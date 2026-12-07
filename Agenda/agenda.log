@@ -1,0 +1,50 @@
+1::FINE::agenda.Main::main::Mon Dec 07 11:57:55 BRT 2026::Aplicação iniciada
+26::FINER::agenda.UI.TelaPrincipal::carregarTabela::Mon Dec 07 11:57:55 BRT 2026::Carregando tabela com filtro: Todos
+26::FINER::agenda.db.Conexao::conectar::Mon Dec 07 11:57:55 BRT 2026::Abrindo conexão com o banco: jdbc:mysql://localhost:3306/agenda?createDatabaseIfNotExist=true
+26::FINE::agenda.models.CompromissoDAO::listar::Mon Dec 07 11:57:56 BRT 2026::Executando SELECT com filtro: Todos
+26::FINEST::agenda.models.CompromissoDAO::listar::Mon Dec 07 11:57:56 BRT 2026::Registro lido: 1 - Teste
+26::FINER::agenda.models.CompromissoDAO::listar::Mon Dec 07 11:57:56 BRT 2026::Total de registros retornados: 1
+26::FINE::agenda.UI.TelaPrincipal::lambda$adicionarBotao$1::Mon Dec 07 11:59:03 BRT 2026::Evento: clique no botão Cadastrar
+26::FINER::agenda.UI.TelaPrincipal::lerFormulario::Mon Dec 07 11:59:03 BRT 2026::Formulário validado: Teste2
+26::FINE::agenda.commands.CadastrarCommand::execute::Mon Dec 07 11:59:03 BRT 2026::Executando comando Cadastrar
+26::FINER::agenda.db.Conexao::conectar::Mon Dec 07 11:59:03 BRT 2026::Abrindo conexão com o banco: jdbc:mysql://localhost:3306/agenda?createDatabaseIfNotExist=true
+26::FINE::agenda.models.CompromissoDAO::inserir::Mon Dec 07 11:59:03 BRT 2026::Executando INSERT: Teste2
+26::FINER::agenda.models.CompromissoDAO::inserir::Mon Dec 07 11:59:03 BRT 2026::Linhas inseridas: 1
+26::FINE::agenda.commands.CadastrarCommand::execute::Mon Dec 07 11:59:03 BRT 2026::Comando Cadastrar finalizado
+26::FINER::agenda.UI.TelaPrincipal::limpar::Mon Dec 07 11:59:03 BRT 2026::Limpando formulário
+26::FINER::agenda.UI.TelaPrincipal::carregarTabela::Mon Dec 07 11:59:03 BRT 2026::Carregando tabela com filtro: Todos
+26::FINER::agenda.db.Conexao::conectar::Mon Dec 07 11:59:03 BRT 2026::Abrindo conexão com o banco: jdbc:mysql://localhost:3306/agenda?createDatabaseIfNotExist=true
+26::FINE::agenda.models.CompromissoDAO::listar::Mon Dec 07 11:59:03 BRT 2026::Executando SELECT com filtro: Todos
+26::FINEST::agenda.models.CompromissoDAO::listar::Mon Dec 07 11:59:03 BRT 2026::Registro lido: 1 - Teste
+26::FINEST::agenda.models.CompromissoDAO::listar::Mon Dec 07 11:59:03 BRT 2026::Registro lido: 2 - Teste2
+26::FINER::agenda.models.CompromissoDAO::listar::Mon Dec 07 11:59:03 BRT 2026::Total de registros retornados: 2
+26::FINE::agenda.UI.TelaPrincipal::preencherFormulario::Mon Dec 07 11:59:04 BRT 2026::Evento: seleção do compromisso 2
+26::FINE::agenda.UI.TelaPrincipal::lambda$adicionarBotao$1::Mon Dec 07 12:02:04 BRT 2026::Evento: clique no botão Excluir
+26::FINER::agenda.UI.TelaPrincipal::excluir::Mon Dec 07 12:02:05 BRT 2026::Resposta da confirmação de exclusão: 0
+26::FINE::agenda.commands.ExcluirCommand::execute::Mon Dec 07 12:02:05 BRT 2026::Executando comando Excluir
+26::FINER::agenda.db.Conexao::conectar::Mon Dec 07 12:02:05 BRT 2026::Abrindo conexão com o banco: jdbc:mysql://localhost:3306/agenda?createDatabaseIfNotExist=true
+26::FINE::agenda.models.CompromissoDAO::excluir::Mon Dec 07 12:02:05 BRT 2026::Executando DELETE do código 2
+26::FINER::agenda.models.CompromissoDAO::excluir::Mon Dec 07 12:02:05 BRT 2026::Linhas excluídas: 1
+26::FINE::agenda.commands.ExcluirCommand::execute::Mon Dec 07 12:02:05 BRT 2026::Comando Excluir finalizado
+26::FINER::agenda.UI.TelaPrincipal::limpar::Mon Dec 07 12:02:05 BRT 2026::Limpando formulário
+26::FINER::agenda.UI.TelaPrincipal::carregarTabela::Mon Dec 07 12:02:05 BRT 2026::Carregando tabela com filtro: Todos
+26::FINER::agenda.db.Conexao::conectar::Mon Dec 07 12:02:05 BRT 2026::Abrindo conexão com o banco: jdbc:mysql://localhost:3306/agenda?createDatabaseIfNotExist=true
+26::FINE::agenda.models.CompromissoDAO::listar::Mon Dec 07 12:02:05 BRT 2026::Executando SELECT com filtro: Todos
+26::FINEST::agenda.models.CompromissoDAO::listar::Mon Dec 07 12:02:05 BRT 2026::Registro lido: 1 - Teste
+26::FINER::agenda.models.CompromissoDAO::listar::Mon Dec 07 12:02:05 BRT 2026::Total de registros retornados: 1
+26::FINE::agenda.UI.TelaPrincipal::preencherFormulario::Mon Dec 07 12:02:26 BRT 2026::Evento: seleção do compromisso 1
+26::FINE::agenda.UI.TelaPrincipal::lambda$adicionarBotao$1::Mon Dec 07 12:02:27 BRT 2026::Evento: clique no botão Concluir
+26::FINE::agenda.commands.AlterarCommand::execute::Mon Dec 07 12:02:27 BRT 2026::Executando comando Alterar
+26::FINER::agenda.db.Conexao::conectar::Mon Dec 07 12:02:27 BRT 2026::Abrindo conexão com o banco: jdbc:mysql://localhost:3306/agenda?createDatabaseIfNotExist=true
+26::FINE::agenda.models.CompromissoDAO::alterar::Mon Dec 07 12:02:27 BRT 2026::Executando UPDATE do código 1
+26::FINER::agenda.models.CompromissoDAO::alterar::Mon Dec 07 12:02:27 BRT 2026::Linhas alteradas: 1
+26::FINE::agenda.commands.AlterarCommand::execute::Mon Dec 07 12:02:27 BRT 2026::Comando Alterar finalizado
+26::FINER::agenda.UI.TelaPrincipal::limpar::Mon Dec 07 12:02:27 BRT 2026::Limpando formulário
+26::FINER::agenda.UI.TelaPrincipal::carregarTabela::Mon Dec 07 12:02:27 BRT 2026::Carregando tabela com filtro: Todos
+26::FINER::agenda.db.Conexao::conectar::Mon Dec 07 12:02:27 BRT 2026::Abrindo conexão com o banco: jdbc:mysql://localhost:3306/agenda?createDatabaseIfNotExist=true
+26::FINE::agenda.models.CompromissoDAO::listar::Mon Dec 07 12:02:27 BRT 2026::Executando SELECT com filtro: Todos
+26::FINEST::agenda.models.CompromissoDAO::listar::Mon Dec 07 12:02:27 BRT 2026::Registro lido: 1 - Teste
+26::FINER::agenda.models.CompromissoDAO::listar::Mon Dec 07 12:02:27 BRT 2026::Total de registros retornados: 1
+26::FINE::agenda.UI.TelaPrincipal::preencherFormulario::Mon Dec 07 12:02:28 BRT 2026::Evento: seleção do compromisso 1
+26::FINE::agenda.UI.TelaPrincipal::lambda$adicionarBotao$1::Mon Dec 07 12:02:30 BRT 2026::Evento: clique no botão Limpar
+26::FINER::agenda.UI.TelaPrincipal::limpar::Mon Dec 07 12:02:30 BRT 2026::Limpando formulário

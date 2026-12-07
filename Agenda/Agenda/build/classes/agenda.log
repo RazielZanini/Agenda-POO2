@@ -1,0 +1,5 @@
+3::FINE::agenda.Main::main::Fri Dec 04 15:54:08 GMT-03:00 2026::Aplicação iniciada
+37::FINER::agenda.UI.TelaPrincipal::carregarTabela::Fri Dec 04 15:54:08 GMT-03:00 2026::Carregando tabela com filtro: Todos
+37::FINER::agenda.db.Conexao::conectar::Fri Dec 04 15:54:08 GMT-03:00 2026::Abrindo conexão com o banco: jdbc:mysql://localhost:3306/agenda
+37::SEVERE::agenda.UI.TelaPrincipal::erro::Fri Dec 04 15:54:08 GMT-03:00 2026::Erro ao consultar o banco: java.sql.SQLException: No suitable driver found for jdbc:mysql://localhost:3306/agenda
+37::FINE::agenda.UI.TelaPrincipal$3::windowClosing::Fri Dec 04 15:54:17 GMT-03:00 2026::Aplicação encerrada pelo usuário
